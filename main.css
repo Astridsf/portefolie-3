@@ -1,0 +1,60 @@
+body {
+    background-color: #FFF9F2; /*denne farve har jeg fra AI*/
+    font-family:'Georgia';
+}
+
+/*-----------------------------------------------------nav section----------------------------------------------------*/
+.main-nav {
+    display: flex; /*starter flex*/
+    justify-content: space-between;
+}
+
+.nav-img-search{
+    display: flex;
+    align-items: center;                /*Placer alle elementerne midt på den lodrette akse*/
+    justify-content: flex-start;        /*Læg det første element helt til venstre, det sidste helt til højre — og fordel resten jævnt imellem*/
+    list-style: none;                   /*fjerne prikker*/
+    margin: 0;                          /*Fjerner browserens standard-ydre afstand omkring elementet --> gør at jeg kan billede helt til venstre*/
+    padding: 0;                         /*Fjerner browserens standard-indre afstand (luft mellem kant og indhold)*/
+
+    gap: 12px;                          /* pæn afstand mellem højre elementer */
+}
+
+/*dem hvor der er billeder med, er man nødt til at lave en sepaert til hvor man redigerer i hvordan det skal styles*/
+.nav-img-search li:nth-child(1) img {
+    height: 55px;                       /* mindre logo */
+    width: auto;
+    margin-right: auto;               /* skubber de andre til højre */
+    border-radius: 8px;
+}
+
+.nav-img-search li:nth-child(1) {
+    margin-right: auto;         /* skubber de andre helt til højre */
+}
+
+.nav-img-search li:nth-child(2) img {
+    height: 35px;                       /* lidt mindre */
+    width: auto;
+    margin-left: 12px;
+}
+
+.nav-img-search li:nth-child(3) {
+    font-family: 'Inter';
+    margin-left: 12px;
+    white-space: nowrap; /*???*/
+}
+
+.nav-img-search li:nth-child(4) img {
+    height: 35px;                       /* mindre logo */
+    width: auto;
+    margin-left: 16px;
+
+}
+
+
+
+
+
+@media (max-width:640px){ /*til mobilen*/
+    .find{display:none}
+}
