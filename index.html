@@ -1,43 +1,92 @@
 <!doctype html>
-<html lang="en">
+<html lang="da">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <link rel="stylesheet" href="main.css">
-    <title>Portefolie 10/10</title>
+    <title>Portfolie 10/10</title>
 
 </head>
 <body>
-<main>
-    <header>
-        <img src="Hjemmeside/zetland%20logo.png" alt="Logo">
-        <nav class="main-nav">
-            <ul class="nav-img-search">
-                <li><img src="search-tag.png" alt="search-tag"></li>
-                <li>Find historier</li>
-                <li><img src="menu.png" alt="Menu"></li>
-            </ul>
-        </nav>
 
-        <h1>I dag</h1>
-    </header>
+<header>
+    <img src="Hjemmeside/zetland%20logo.png" alt="zetland logo" class="logo">
+    <!--Kildehenvisning: https://www.zetland.dk/-->
+
+    <nav>
+        <ul class="nav-img-search">
+            <li><img src="search-tag.png" alt="search-tag"></li>
+            <!--Kildehenvisning: https://fonts.google.com/icons?icon.size=60&icon.color=%231f1f1f-->
+            <li>Find historier</li>
+            <li><img src="menu.png" alt="Menu"></li>
+            <!--Kildehenvisning: https://fonts.google.com/icons?icon.size=60&icon.color=%231f1f1f-->
+        </ul>
+    </nav>
+</header>
+
+<main>
+    <h1>I dag</h1>
+
+    <!--artikel 1-->
+    <section class="articleTrump"> <!--Kildehenvisning: https://www.zetland.dk/ (både tekst og billeder)-->
+        <img src="article1-trump.png" alt="Artikelbillede1" class="article1-img">
+
+        <div class="description">
+            <h2>Trump kalder sig for "fredens præsident". <br>
+                Hans cv giver et praj om, hvor der nu vil ske i Gaza</h2>
+            <p>Af Mads Olrik - 25 minutter - 09.10.2025</p>
+        </div>
+    </section>
+
+
+    <!--artikel 2-->
+    <section class="articleDrones"> <!--Kildehenvisning: https://www.zetland.dk/ (både tekst og billeder)-->
+        <img src="articleDrones.png" alt="Artikelbillede2" class="article2-img">
+        <div class="description2">
+            <h2>Seks minutter inden drone-alarmen fløj noget gennem luften. Et... skolefly fra Roskilde?<br>
+                Ugens største mysterium, forklaret
+            </h2>
+            <h3>16 dage uden svar. Og vi skal ikke lede efter dem, siger statsministeren.</h3>
+
+            <p>Af Kaare Sørensen, Theis Ehler Molin og Mathias Mencke - 17 minutter</p>
+        </div>
+    </section>
 
 </main>
 
-<footer>
-<nav>
+<!--footer--->
+<footer class="footer-section"> <!--Kildehenvisning: https://www.zetland.dk/ (både tekst og billeder)-->
+    <div class="footer-information">
+        <img src="Hjemmeside/zetland%20logo.png" alt="zetland-footer logo" class="logo-footer">
+        <ul>
+            <li>Zetland ApS</li>
+            <li> CVR: 34469377</li>
+            <li>Njalsgade 19D, 1. sal <br>
+                2300 København S
+            </li>
+        </ul>
+    </div>
 
-</nav>
+    <div class="footer-contact">
+        <h3>Kontakt</h3>
+        <ul>
+            <li>Medlemmer: <a href="mailto:medlem@zetland.dk">medlem@zetland.dk</a></li>
+            <li>Generelt: <a href="mailto:skriv@zetland.dk">skriv@zetland.dk</a></li>
+            <li>Telefon: <a href="tel:61680034">61680034</a></li>
+            <li><p>Hver tirsdag og torsdag ml. 10-12</p></li>
+        </ul>
+    </div>
+
+    <nav class="footer-links">
+        <h3>Links</h3>
+        <ul> <!--kildehenvisning: https://chatgpt.com/c/68e83265-7ec8-8332-9e4a-322bafe0af3b-->
+            <li><a href="#">Forlag</a></li>
+            <li><a href="#">Undervisning</a></li>
+            <li><a href="#">Pionérer</a></li>
+            <li><a href="#">Vilkår</a></li>
+        </ul>
+    </nav>
 </footer>
-
-
-<nav>
-    <ul class="kontakt-list">
-        <li><span>Telefon</span> +45 29 92 28 32</li>
-        <li><span>E-mail</span> <a href="mailto:astridsfalkenberg@gmail.com">astridsfalkenberg@gmail.com</a></li>
-        <li><span>Adresse</span> 2100 København Ø</li>
-    </ul>
-</nav>
 
 </body>
 </html>

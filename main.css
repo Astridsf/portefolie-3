@@ -1,60 +1,248 @@
 body {
-    background-color: #FFF9F2; /*denne farve har jeg fra AI*/
-    font-family:'Georgia';
+    background-color: #FFF9F2; /*Kildehenvisning: https://chatgpt.com/c/68e83639-f7f4-8326-b0e5-f1c8008ce11e*/
+    font-family: Arial, sans-serif;
 }
 
 /*-----------------------------------------------------nav section----------------------------------------------------*/
-.main-nav {
-    display: flex; /*starter flex*/
-    justify-content: space-between;
-}
 
-.nav-img-search{
+header {
+    background-color: #FFF9F2; /*Kildehenvisning: https://chatgpt.com/c/68e83639-f7f4-8326-b0e5-f1c8008ce11e*/
     display: flex;
-    align-items: center;                /*Placer alle elementerne midt på den lodrette akse*/
-    justify-content: flex-start;        /*Læg det første element helt til venstre, det sidste helt til højre — og fordel resten jævnt imellem*/
-    list-style: none;                   /*fjerne prikker*/
-    margin: 0;                          /*Fjerner browserens standard-ydre afstand omkring elementet --> gør at jeg kan billede helt til venstre*/
-    padding: 0;                         /*Fjerner browserens standard-indre afstand (luft mellem kant og indhold)*/
-
-    gap: 12px;                          /* pæn afstand mellem højre elementer */
+    justify-content: space-between; /*note: 'placerer logo til venstre, nav-liste til højre'*/
+    align-items: center;
+    padding: 10px;
+    border-bottom: 1px solid #eee; /*Kildehenvisning: https://chatgpt.com/c/68e8339b-f9e8-832e-bbad-cdd132d48712*/
+    position: sticky; /*Kildehenvisning: https://chatgpt.com/c/68e8340e-8e74-8327-99ff-68f10c3cb983*/
+    top: 0;
+    width: 98%;
 }
 
-/*dem hvor der er billeder med, er man nødt til at lave en sepaert til hvor man redigerer i hvordan det skal styles*/
-.nav-img-search li:nth-child(1) img {
-    height: 55px;                       /* mindre logo */
+.logo {
+    height: 55px;
     width: auto;
-    margin-right: auto;               /* skubber de andre til højre */
+    margin-bottom: 10px;
     border-radius: 8px;
 }
 
-.nav-img-search li:nth-child(1) {
-    margin-right: auto;         /* skubber de andre helt til højre */
+.nav-img-search {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    gap: 45px; /*note: afstand mellem de tre elementer*/
+    margin: 0;
+    padding: 0;
 }
 
-.nav-img-search li:nth-child(2) img {
-    height: 35px;                       /* lidt mindre */
+/* fælles ikon-størrelse */
+.nav-img-search img {
+    height: 35px;
     width: auto;
+    display: block;
+}
+
+.nav-img-search li:nth-child(2) {
+    display: flex;
+    align-items: center; /*note: placerer teksten midt i forhold til de to ikonerne */
+    font-family: Arial, sans-serif;
     margin-left: 12px;
 }
 
-.nav-img-search li:nth-child(3) {
-    font-family: 'Inter';
-    margin-left: 12px;
-    white-space: nowrap; /*???*/
+/*--------MAIN*/
+
+h1 {
+    text-align: center;
+    margin-top: 45px;
 }
 
-.nav-img-search li:nth-child(4) img {
-    height: 35px;                       /* mindre logo */
+/*artikel 1*/
+.articleTrump {
+    background-color: #3A3F91; /*Kildehenvisning: https://chatgpt.com/c/68e8357a-9dd8-8330-9195-de5deb3848f7*/
+    display: flex;
+    border-radius: 15px;
+    overflow: hidden; /*Kilde henvisning: https://chatgpt.com/c/68e837da-3090-8326-8c30-27e8ff37a139*/
+    margin: 30px auto;
+    max-width: 1250px;
+
+    .article1-img {
+        width: 50%; /*Kilde henvisning: https://chatgpt.com/c/68e837da-3090-8326-8c30-27e8ff37a139*/
+        object-fit: cover; /*note: denne funktion fylder boksen ud*/
+    }
+
+    .description {
+        color: white;
+        display: flex;
+        justify-content: center;
+        flex-direction: column;
+        padding: 45px;
+        width: 50%; /*Kilde henvisning: https://chatgpt.com/c/68e837da-3090-8326-8c30-27e8ff37a139*/
+    }
+
+    .description h2 { /*bruger Descendant selector*/
+        font-size: 1.8rem;
+        font-weight: bold; /*note: gør teksten fed*/
+        margin-bottom: 20px;
+    }
+
+    .description p {
+        font-size: 1rem;
+        margin: 0;
+    }
+}
+
+/*artikel 2*/
+/*det skal siges, at jeg brugte meget det samme kode til artikel 2 fra artikel 1*/
+.articleDrones {
+    background-color: black;
+    display: flex;
+    flex-direction: row-reverse; /*Kildehenvisning: https://chatgpt.com/c/68e837da-3090-8326-8c30-27e8ff37a139*/
+    border-radius: 15px;
+    overflow: hidden;
+    margin: 30px auto;
+    max-width: 1250px;
+}
+
+.article2-img {
+    width: 50%;
+    object-fit: cover;
+}
+
+.description2 {
+    color: white;
+    display: flex;
+    justify-content: center;
+    flex-direction: column; /*note: centrerer lodret*/
+    padding: 45px;
+    width: 50%;
+    line-height: 1.2;
+}
+
+.description2 h2 { /*bruger Descendant selector*/
+    font-size: 2.8rem;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.description2 h3 { /*bruger Descendant selector*/
+    font-size: 1.8rem;
+}
+
+.description2 p {
+    font-size: 1rem;
+    margin: 0;
+}
+
+/*footer*/
+footer {
+    background-color: #F5F1EC; /*Kildehenvisning: https://chatgpt.com/c/68e83639-f7f4-8326-b0e5-f1c8008ce11e*/
+    display: flex;
+    justify-content: space-between;
+    align-items: start;
+    padding: 45px;
+    margin: 0 auto;
+    gap: 60px;
+    line-height: 1.5;
+}
+
+.logo-footer {
+    height: 65px;
     width: auto;
-    margin-left: 16px;
+    border-radius: 15px;
+    margin-bottom: 10px;
+}
 
+.footer-contact h3 {
+    margin-bottom: 10px;
+}
+
+ul {
+    list-style: none;
+    padding: 0; /*note: få tekst under logo og h3*/
+}
+
+li {
+    margin-bottom: 4px;
+}
+
+footer a { /*Kildehenvisning: https://chatgpt.com/c/68e840f4-9788-8326-b767-32507af88725*/
+    color: #e6542b;
+    text-decoration: none; /*note: fjerner understregning */
+}
+
+footer a:hover { /*Kildehenvisning: https://chatgpt.com/c/68e840f4-9788-8326-b767-32507af88725*/
+    text-decoration: underline; /*note: viser understregning, når musen kører henover */
+}
+
+@media (max-width: 900px) {
+    body {
+        background-color: #FFFDF8; /*Kildehenvisning: https://chatgpt.com/c/68e83639-f7f4-8326-b0e5-f1c8008ce11e*/
+        flex-direction: column;    /*note: gør at det bliver lodret*/
+    }
+
+    header{
+        align-items: center; /*note: centrerer mit logo og menu på midten*/
+        width: 100%;             /*note: gør at min header udfylder hele skærmens bredde*/
+        padding: 15px;
+    }
+    .nav-img-search {
+        gap: 15px;
+    }
+
+    .articleTrump {
+        flex-direction: column;
+        max-width: 100%;        /*note: gør at min header udfylder hele skærmens bredde*/
+        margin: 20px 12px;
+    }
+
+    .articleDrones {
+        flex-direction: column;
+        max-width: 100%;        /*note: gør at min header udfylder hele skærmens bredde*/
+        margin: 20px 12px;
+    }
+
+    .article1-img,
+    .article2-img {
+        max-width: 100%;
+    }
+
+    .description,
+    .description2 {
+        max-width: 100%;
+        padding: 20px;
+    }
+    .description h2 {
+        font-size: 1.4rem;          /*giver h2 en mindre overskift på mobil*/
+    }
+    .description2 h2 {
+        font-size: 1.8rem; /*giver h2 en mindre overskift på mobil, men større en h2 ovenover(denne er hovedhistorie)*/
+    }
+    .description2 h3{
+        font-size: 1.1rem;
+    }
+    .footer{
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 25px;
+        padding: 25px;
+    }
+    .logo-footer{
+        height: 50px;
+    }
 }
 
 
 
 
 
-@media (max-width:640px){ /*til mobilen*/
-    .find{display:none}
-}
+
+
+
+
+
+
+
+
+
+
+
+
+
