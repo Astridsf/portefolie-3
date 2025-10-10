@@ -175,7 +175,6 @@ footer a:hover { /*Kildehenvisning: https://chatgpt.com/c/68e840f4-9788-8326-b76
 @media (max-width: 900px) {
     body {
         background-color: #FFFDF8; /*Kildehenvisning: https://chatgpt.com/c/68e83639-f7f4-8326-b0e5-f1c8008ce11e*/
-        flex-direction: column;    /*note: gør at det bliver lodret*/
     }
 
     header{
@@ -183,41 +182,47 @@ footer a:hover { /*Kildehenvisning: https://chatgpt.com/c/68e840f4-9788-8326-b76
         width: 100%;             /*note: gør at min header udfylder hele skærmens bredde*/
         padding: 15px;
     }
+
     .nav-img-search {
         gap: 15px;
     }
 
-    .articleTrump {
-        flex-direction: column;
-        max-width: 100%;        /*note: gør at min header udfylder hele skærmens bredde*/
-        margin: 20px 12px;
-    }
-
+    .articleTrump,
     .articleDrones {
+        display: block;
         flex-direction: column;
+        border-radius: 15px;
+        overflow: hidden;
         max-width: 100%;        /*note: gør at min header udfylder hele skærmens bredde*/
         margin: 20px 12px;
+
+        .article1-img,
+        .article2-img {
+            display: block;
+            width: 100%;
+            max-width:none;
+            height: auto;
+            object-fit: cover;
+        }
+
+        .description,
+        .description2 {
+            width: 100%;
+            padding: 24px 20px;
+            margin: 0;
+        }
+
+        .description h2 {
+            font-size: 1.4rem;          /*giver h2 en mindre overskift på mobil*/
+        }
+        .description2 h2 {
+            font-size: 1.8rem; /*giver h2 en mindre overskift på mobil, men større en h2 ovenover(denne er hovedhistorie)*/
+        }
+        .description2 h3{
+            font-size: 1.1rem;
+        }
     }
 
-    .article1-img,
-    .article2-img {
-        max-width: 100%;
-    }
-
-    .description,
-    .description2 {
-        max-width: 100%;
-        padding: 20px;
-    }
-    .description h2 {
-        font-size: 1.4rem;          /*giver h2 en mindre overskift på mobil*/
-    }
-    .description2 h2 {
-        font-size: 1.8rem; /*giver h2 en mindre overskift på mobil, men større en h2 ovenover(denne er hovedhistorie)*/
-    }
-    .description2 h3{
-        font-size: 1.1rem;
-    }
     .footer{
         flex-direction: column;
         align-items: flex-start;
@@ -228,9 +233,6 @@ footer a:hover { /*Kildehenvisning: https://chatgpt.com/c/68e840f4-9788-8326-b76
         height: 50px;
     }
 }
-
-
-
 
 
 
